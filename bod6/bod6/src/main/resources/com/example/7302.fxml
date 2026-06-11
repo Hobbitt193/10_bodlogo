@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="349.0" prefWidth="501.0" style="-fx-background-color: cyan;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Controller">
+   <children>
+      <Label layoutX="-1.0" prefHeight="104.0" prefWidth="501.0" style="-fx-background-color: #2ecc71;" text="RGB7302 - Цифрүүдийн нийлбэр: Өгөгдсөн тооны цифрүүдийн нийлбэрийг ол." wrapText="true">
+         <font>
+            <Font name="Arial Bold Italic" size="18.0" />
+         </font>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </Label>
+      <Label layoutX="14.0" layoutY="112.0" text="Натурал тоо:">
+         <font>
+            <Font name="Arial Bold" size="26.0" />
+         </font>
+      </Label>
+      <TextField fx:id="naturaltoo" layoutX="188.0" layoutY="114.0" prefHeight="31.0" prefWidth="172.0" promptText="natural toog ugnu uu..." />
+      <Button layoutX="380.0" layoutY="110.0" mnemonicParsing="false" onAction="#dar" prefHeight="39.0" prefWidth="84.0" text="DAR">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Button>
+      <Label layoutX="14.0" layoutY="201.0" text="Цифрүүдийн нийлбэр:">
+         <font>
+            <Font name="Arial Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="hariu" layoutX="274.0" layoutY="190.0" prefHeight="47.0" prefWidth="84.0">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+         <font>
+            <Font name="Arial" size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

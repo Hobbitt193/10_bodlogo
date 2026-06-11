@@ -1,0 +1,260 @@
+2026.06.02 14:51:39 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\user\OneDrive\Desktop\tusul\bod3' for client Visual Studio Code 1.122.1.
+2026.06.02 14:51:40 INFO  Memory monitor started
+2026.06.02 14:51:42 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.02 14:51:43 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 02, 2026 2:51:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.06.02 14:51:43 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.02 14:51:43 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.02 14:51:44 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2026.06.02 14:51:44 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.06.02 14:51:45 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.02 14:51:44 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+Jun 02, 2026 2:51:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+2026.06.02 14:51:48 WARN  no build target for: C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java
+2026.06.02 14:51:48 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.02 14:51:49 INFO  running 'C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3 -Dmaven.home=C:\Users\user\AppData\Local\Temp\metals10329569904454178684 -cp C:\Users\user\AppData\Local\Temp\metals10329569904454178684\maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain generate-sources ch.epfl.scala:bloop-maven-plugin:2.0.3:bloopInstall -DdownloadSources=true'
+2026.06.02 14:51:50 ERROR WARNING: A restricted method in java.lang.System has been called
+2026.06.02 14:51:50 ERROR WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/C:/Users/user/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/jansi-2.4.1.jar)
+2026.06.02 14:51:50 ERROR WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+2026.06.02 14:51:50 ERROR WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+2026.06.02 14:51:50 ERROR 
+2026.06.02 14:51:50 ERROR WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+2026.06.02 14:51:50 ERROR WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/C:/Users/user/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar)
+2026.06.02 14:51:50 ERROR WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+2026.06.02 14:51:50 ERROR WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+2026.06.02 14:51:52 INFO  [INFO] Scanning for projects...
+2026.06.02 14:51:52 INFO  [INFO] 
+2026.06.02 14:51:52 INFO  [INFO] --------------------------< com.example:bod3 >--------------------------
+2026.06.02 14:51:52 INFO  [INFO] Building bod3 1.0-SNAPSHOT
+2026.06.02 14:51:52 INFO  [INFO]   from pom.xml
+2026.06.02 14:51:52 INFO  [INFO] --------------------------------[ jar ]---------------------------------
+2026.06.02 14:51:52 INFO  [INFO] 
+2026.06.02 14:51:52 INFO  [INFO] --- bloop:2.0.3:bloopInstall (default-cli) @ bod3 ---
+2026.06.02 14:51:53 WARN  no build target for: C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java
+2026.06.02 14:51:54 INFO  [ERROR] org.scala-lang:scala([0-9]?)-library is missing from project dependencies
+2026.06.02 14:51:54 INFO  [ERROR] org.scala-lang:scala([0-9]?)-library is missing from project dependencies
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Generated .bloop\bod3.json
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-fxml:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-fxml:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-controls:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-controls:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:win:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-graphics:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-graphics:jar:win:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:13:compile (sources = false)
+2026.06.02 14:51:54 INFO  [INFO] Resolving artifact: org.openjfx:javafx-base:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] SUCCESS: org.openjfx:javafx-base:jar:13:compile (sources = true)
+2026.06.02 14:51:54 INFO  [INFO] Generated .bloop\bod3-test.json
+2026.06.02 14:51:54 INFO  [INFO] ------------------------------------------------------------------------
+2026.06.02 14:51:54 INFO  [INFO] BUILD SUCCESS
+2026.06.02 14:51:54 INFO  [INFO] ------------------------------------------------------------------------
+2026.06.02 14:51:54 INFO  [INFO] Total time:  2.689 s
+2026.06.02 14:51:54 INFO  [INFO] Finished at: 2026-06-02T14:51:55+08:00
+2026.06.02 14:51:54 INFO  [INFO] ------------------------------------------------------------------------
+2026.06.02 14:51:55 INFO  time: ran 'mvn bloopInstall' in 5.79s
+2026.06.02 14:51:55 INFO  Attempting to connect to the build server...
+2026.06.02 14:51:55 INFO  Found a Bloop server running
+2026.06.02 14:51:55 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\bsp.trace.json or C:\Users\user\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.06.02 14:51:55 INFO  time: Connected to build server in 0.53s
+2026.06.02 14:51:55 INFO  Connected to Build server: Bloop v2.0.19
+2026.06.02 14:51:55 INFO  time: Imported build in 0.21s
+2026.06.02 14:52:02 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.02 14:52:11 INFO  time: indexed workspace in 15s
+2026.06.02 14:52:11 INFO  compiling bod3 (5 java sources)
+2026.06.02 14:52:13 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 14:52:13 INFO  time: compiled bod3 in 1.89s
+2026.06.02 14:52:13 INFO  Created report: Optional.empty
+2026.06.02 14:52:13 INFO  java.nio.file.InvalidPathException: Illegal char <
+> at index 92: not setting the location of system... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_java.nio.file.Invali..._14-52-13-615.md")
+2026.06.02 14:52:13 INFO  Created report: Optional.empty
+2026.06.02 14:52:13 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-52-13-652.md")
+Jun 02, 2026 2:52:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 34
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 36
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 38
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 39
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+Jun 02, 2026 2:52:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 41
+Jun 02, 2026 2:53:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 68
+Jun 02, 2026 2:53:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 69
+Jun 02, 2026 2:53:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 65
+Jun 02, 2026 2:53:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 72
+2026.06.02 14:53:28 INFO  compiling bod3 (5 java sources)
+2026.06.02 14:53:29 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 14:53:29 INFO  Created report: Optional.empty
+2026.06.02 14:53:29 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+Jun 02, 2026 3:01:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 103
+Jun 02, 2026 3:01:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 111
+2026.06.02 15:01:52 INFO  Deduplicating compilation of bod3 from bsp client 'Metals 1.6.7' (since 9m 57.241s)
+2026.06.02 15:01:52 INFO  compiling bod3 (5 java sources)
+2026.06.02 15:01:52 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 15:01:52 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+Jun 02, 2026 3:15:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 159
+Jun 02, 2026 3:15:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 160
+2026.06.02 15:16:57 INFO  Deduplicating compilation of bod3 from bsp client 'Metals 1.6.7' (since 25m 1.571s)
+2026.06.02 15:16:57 INFO  compiling bod3 (5 java sources)
+2026.06.02 15:16:57 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 15:16:57 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+Jun 02, 2026 3:19:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 372
+Jun 02, 2026 3:19:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 374
+Jun 02, 2026 3:19:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 397
+Jun 02, 2026 3:20:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 478
+Jun 02, 2026 3:25:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 514
+2026.06.02 15:25:52 INFO  Deduplicating compilation of bod3 from bsp client 'Metals 1.6.7' (since 33m 57.345s)
+2026.06.02 15:25:52 INFO  compiling bod3 (5 java sources)
+2026.06.02 15:25:52 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 15:25:52 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+2026.06.02 15:27:05 INFO  Deduplicating compilation of bod3 from bsp client 'Metals 1.6.7' (since 35m 9.907s)
+2026.06.02 15:27:05 INFO  compiling bod3 (5 java sources)
+2026.06.02 15:27:05 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 15:27:05 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+Jun 02, 2026 3:29:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 920
+Jun 02, 2026 3:29:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 936
+Jun 02, 2026 3:29:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 962
+Jun 02, 2026 3:30:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1041
+Jun 02, 2026 3:30:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1150
+Jun 02, 2026 3:30:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1164
+Jun 02, 2026 3:30:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1167
+2026.06.02 15:30:43 INFO  Deduplicating compilation of bod3 from bsp client 'Metals 1.6.7' (since 38m 48.194s)
+2026.06.02 15:30:43 INFO  compiling bod3 (5 java sources)
+2026.06.02 15:30:43 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.02 15:30:43 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-53-29-822.md")
+Jun 02, 2026 3:33:25 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Jun 02, 2026 3:56:48 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.02 16:07:15 INFO  Shutting down server
+2026.06.02 16:07:15 INFO  Memory monitor stopped
+2026.06.02 16:07:15 INFO  shutting down Metals
+2026.06.02 16:07:15 INFO  Shut down connection with build server.
+2026.06.02 16:07:15 INFO  Exiting server
+2026.06.03 11:17:06 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\user\OneDrive\Desktop\tusul\bod3' for client Visual Studio Code 1.122.1.
+2026.06.03 11:17:06 INFO  Memory monitor started
+2026.06.03 11:17:08 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.03 11:17:08 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.03 11:17:08 INFO  Attempting to connect to the build server...
+2026.06.03 11:17:08 INFO  No running Bloop server found, starting one.
+2026.06.03 11:17:14 INFO  Starting compilation server
+2026.06.03 11:17:21 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod3\bod3\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.03 11:17:23 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\bsp.trace.json or C:\Users\user\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.06.03 11:17:24 INFO  time: Connected to build server in 15s
+2026.06.03 11:17:23 INFO  Connected to Build server: Bloop v2.0.19
+2026.06.03 11:17:23 INFO  time: Imported build in 0.22s
+Jun 03, 2026 11:17:32 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.03 11:17:32 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.03 11:17:33 INFO  time: indexed workspace in 9.44s
+2026.06.03 11:17:37 INFO  compiling bod3 (5 java sources)
+2026.06.03 11:17:39 WARN  javac: [options] location of system modules is not set in conjunction with -source 11
+2026.06.03 11:17:39 INFO  time: compiled bod3 in 1.73s
+2026.06.03 11:17:39 INFO  java.nio.file.InvalidPathException: Illegal char <
+> at index 92: not setting the location of system... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_java.nio.file.Invali..._14-52-13-615.md")
+2026.06.03 11:17:39 INFO  Unexpected error when compiling bod3: java.nio.file.InvalidPathException: Illegal char <
+> at index ... (full report at: "C:\Users\user\OneDrive\Desktop\tusul\bod3\.metals\.reports\bloop\2026-06-02\r_Unexpected error whe..._14-52-13-652.md")
+2026.06.03 11:25:38 INFO  Shutting down server
+2026.06.03 11:25:38 INFO  Memory monitor stopped
+2026.06.03 11:25:38 INFO  shutting down Metals
+2026.06.03 11:25:38 INFO  Shut down connection with build server.
+2026.06.03 11:25:38 INFO  Exiting server

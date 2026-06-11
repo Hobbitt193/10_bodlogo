@@ -1,0 +1,56 @@
+2026.06.04 15:52:00 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4' for client Visual Studio Code 1.123.0.
+2026.06.04 15:52:00 INFO  Memory monitor started
+2026.06.04 15:52:03 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.04 15:52:03 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+Jun 04, 2026 3:52:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+Jun 04, 2026 3:52:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+Jun 04, 2026 3:52:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Jun 04, 2026 3:52:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+Jun 04, 2026 3:52:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.06.04 15:52:05 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:06 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:06 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:10 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:17 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:17 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:22 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:24 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:52:24 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:53:40 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.04 15:53:40 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.04 15:53:40 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 04, 2026 3:53:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+2026.06.04 15:53:40 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.04 15:53:42 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 04, 2026 3:53:42 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.04 15:53:42 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.04 15:58:11 INFO  no build target found for C:\Users\user\OneDrive\Desktop\tusul\bod4\bod4\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.04 15:58:58 INFO  Shutting down server
+2026.06.04 15:58:58 INFO  Memory monitor stopped
+2026.06.04 15:58:58 INFO  shutting down Metals
+2026.06.04 15:58:58 INFO  Exiting server
+2026.06.04 15:58:58 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+

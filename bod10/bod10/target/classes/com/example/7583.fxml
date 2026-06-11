@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="353.0" prefWidth="600.0" style="-fx-background-color: #DEDE3E;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Controller">
+   <children>
+      <Label layoutX="167.0" layoutY="14.0" prefHeight="56.0" prefWidth="266.0" text="RGB7583 - Давталт">
+         <font>
+            <Font name="Arial Bold" size="27.0" />
+         </font>
+      </Label>
+      <Label layoutX="18.0" layoutY="149.0" prefHeight="56.0" prefWidth="223.0" style="-fx-background-color: cyan;" text="Натурал тоог дараах алхамаар хувирга" textAlignment="JUSTIFY" wrapText="true">
+         <font>
+            <Font name="Arial Bold" size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="combo" layoutX="249.0" layoutY="154.0" prefHeight="45.0" prefWidth="342.0" />
+      <Button layoutX="259.0" layoutY="224.0" mnemonicParsing="false" onAction="#click" prefHeight="46.0" prefWidth="81.0" text="Darr">
+         <font>
+            <Font name="Arial Bold" size="23.0" />
+         </font>
+      </Button>
+      <Label layoutX="167.0" layoutY="292.0" prefHeight="46.0" prefWidth="75.0" text="Хариу: " textAlignment="JUSTIFY" wrapText="true">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="hariu" layoutX="237.0" layoutY="292.0" prefHeight="46.0" prefWidth="342.0" textAlignment="JUSTIFY" wrapText="true">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="18.0" layoutY="82.0" prefHeight="46.0" prefWidth="223.0" text="Тоогоо оруулна уу.." textAlignment="JUSTIFY" wrapText="true">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="shinetoo" layoutX="226.0" layoutY="82.0" prefHeight="56.0" prefWidth="363.0" promptText="toogoo oruul">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>
